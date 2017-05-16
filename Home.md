@@ -1,1 +1,1 @@
-Welcome to the InstaShrim wiki!
+![](logo.png)Welcome to the InstaShrim wiki!
