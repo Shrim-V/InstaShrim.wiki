@@ -1,4 +1,3 @@
 Welcome to the Shrimstragram wiki!
 
-
-![](logo.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Bhagavan_Vishnu.jpg/250px-Bhagavan_Vishnu.jpg)
